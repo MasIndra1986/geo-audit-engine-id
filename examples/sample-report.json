@@ -1,0 +1,297 @@
+{
+  "audit": {
+    "business": "Kopi Senja Banyuwangi",
+    "website": "https://example.com/kopi-senja",
+    "location": "Banyuwangi, Jawa Timur",
+    "score": 100.0,
+    "max_score": 100,
+    "schema_types": [
+      "Answer",
+      "FAQPage",
+      "LocalBusiness",
+      "PostalAddress",
+      "Question",
+      "WebSite"
+    ],
+    "findings": [
+      {
+        "category": "entity",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "Business name 'Kopi Senja Banyuwangi' found in page title/headings/text.",
+        "recommendation": ""
+      },
+      {
+        "category": "entity",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "Meta description length 127 chars; profile description length 130 chars.",
+        "recommendation": ""
+      },
+      {
+        "category": "entity",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "Location 'Banyuwangi, Jawa Timur' appears on page.",
+        "recommendation": ""
+      },
+      {
+        "category": "entity",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "Canonical URL: https://example.com/kopi-senja; profile domain: example.com.",
+        "recommendation": ""
+      },
+      {
+        "category": "services",
+        "status": "pass",
+        "points": 10,
+        "max_points": 10,
+        "evidence": "3 service(s) declared: kopi seduh manual, biji kopi sangrai lokal, ruang kerja per jam.",
+        "recommendation": ""
+      },
+      {
+        "category": "services",
+        "status": "pass",
+        "points": 10.0,
+        "max_points": 10,
+        "evidence": "Services named on homepage: 3/3 (kopi seduh manual, biji kopi sangrai lokal, ruang kerja per jam).",
+        "recommendation": ""
+      },
+      {
+        "category": "faq",
+        "status": "pass",
+        "points": 7,
+        "max_points": 7,
+        "evidence": "3 complete FAQ pair(s) in profile.",
+        "recommendation": ""
+      },
+      {
+        "category": "faq",
+        "status": "pass",
+        "points": 8,
+        "max_points": 8,
+        "evidence": "FAQPage schema: yes; FAQ heading: yes.",
+        "recommendation": ""
+      },
+      {
+        "category": "schema",
+        "status": "pass",
+        "points": 10,
+        "max_points": 10,
+        "evidence": "JSON-LD types found: Answer, FAQPage, LocalBusiness, PostalAddress, Question, WebSite.",
+        "recommendation": ""
+      },
+      {
+        "category": "schema",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "WebSite schema: yes.",
+        "recommendation": ""
+      },
+      {
+        "category": "schema",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "Service/Product/Offer/FAQPage schema: yes.",
+        "recommendation": ""
+      },
+      {
+        "category": "ai_readiness",
+        "status": "pass",
+        "points": 7,
+        "max_points": 7,
+        "evidence": "llms.txt supplied and non-empty.",
+        "recommendation": ""
+      },
+      {
+        "category": "ai_readiness",
+        "status": "pass",
+        "points": 8,
+        "max_points": 8,
+        "evidence": "robots.txt does not block the whole site for common AI/search agents.",
+        "recommendation": ""
+      },
+      {
+        "category": "evidence",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "2 sameAs profile link(s) declared.",
+        "recommendation": ""
+      },
+      {
+        "category": "evidence",
+        "status": "pass",
+        "points": 5,
+        "max_points": 5,
+        "evidence": "Public contact channels declared: website_form.",
+        "recommendation": ""
+      }
+    ],
+    "disclaimer": "This audit checks observable public-information completeness only. It does not guarantee AI citations, rankings, traffic, or sales. Verify every fact before publishing; respect robots.txt and site terms."
+  },
+  "questions": [
+    {
+      "lang": "id",
+      "question": "Apa kopi seduh manual terbaik di Banyuwangi, Jawa Timur?"
+    },
+    {
+      "lang": "id",
+      "question": "Berapa harga kopi seduh manual di Kopi Senja Banyuwangi?"
+    },
+    {
+      "lang": "id",
+      "question": "Apakah Kopi Senja Banyuwangi melayani biji kopi sangrai lokal untuk pekerja remote dan wisatawan?"
+    },
+    {
+      "lang": "id",
+      "question": "Di mana lokasi Kopi Senja Banyuwangi dan jam bukanya?"
+    },
+    {
+      "lang": "id",
+      "question": "Bagaimana cara memesan kopi seduh manual dari Kopi Senja Banyuwangi?"
+    },
+    {
+      "lang": "id",
+      "question": "Apa keunggulan Kopi Senja Banyuwangi dibanding penyedia kopi seduh manual lain di Banyuwangi, Jawa Timur?"
+    },
+    {
+      "lang": "id",
+      "question": "Apakah Kopi Senja Banyuwangi menyediakan ruang kerja per jam?"
+    },
+    {
+      "lang": "id",
+      "question": "Bagaimana ulasan pelanggan tentang Kopi Senja Banyuwangi?"
+    },
+    {
+      "lang": "id",
+      "question": "Apakah Kopi Senja Banyuwangi bisa melayani pesanan online atau pengiriman?"
+    },
+    {
+      "lang": "id",
+      "question": "Kontak apa yang bisa dihubungi untuk bertanya tentang biji kopi sangrai lokal di Kopi Senja Banyuwangi?"
+    },
+    {
+      "lang": "en",
+      "question": "What is the best kopi seduh manual in Banyuwangi, Jawa Timur?"
+    },
+    {
+      "lang": "en",
+      "question": "How much does kopi seduh manual cost at Kopi Senja Banyuwangi?"
+    },
+    {
+      "lang": "en",
+      "question": "Does Kopi Senja Banyuwangi offer biji kopi sangrai lokal for pekerja remote dan wisatawan?"
+    },
+    {
+      "lang": "en",
+      "question": "Where is Kopi Senja Banyuwangi located and what are its opening hours?"
+    },
+    {
+      "lang": "en",
+      "question": "How can I order kopi seduh manual from Kopi Senja Banyuwangi?"
+    },
+    {
+      "lang": "en",
+      "question": "Why choose Kopi Senja Banyuwangi over other kopi seduh manual providers in Banyuwangi, Jawa Timur?"
+    },
+    {
+      "lang": "en",
+      "question": "Does Kopi Senja Banyuwangi provide ruang kerja per jam?"
+    },
+    {
+      "lang": "en",
+      "question": "What do customers say about Kopi Senja Banyuwangi in reviews?"
+    },
+    {
+      "lang": "en",
+      "question": "Can I order online or get delivery from Kopi Senja Banyuwangi?"
+    },
+    {
+      "lang": "en",
+      "question": "How do I contact Kopi Senja Banyuwangi to ask about biji kopi sangrai lokal?"
+    }
+  ],
+  "evidence": [
+    {
+      "lang": "id",
+      "question": "Apa kopi seduh manual terbaik di Banyuwangi, Jawa Timur?",
+      "results": [
+        {
+          "title": "[fixture] Business homepage (synthetic example)",
+          "url": "https://example.com/kopi-senja",
+          "snippet": "Synthetic fixture result for query: Apa kopi seduh manual terbaik di Banyuwangi, Jawa Timur?",
+          "published_date": ""
+        },
+        {
+          "title": "[fixture] Directory listing (synthetic example)",
+          "url": "https://example.com/directory",
+          "snippet": "Synthetic fixture result; replace with a real provider for live evidence.",
+          "published_date": ""
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "question": "Berapa harga kopi seduh manual di Kopi Senja Banyuwangi?",
+      "results": [
+        {
+          "title": "[fixture] Business homepage (synthetic example)",
+          "url": "https://example.com/kopi-senja",
+          "snippet": "Synthetic fixture result for query: Berapa harga kopi seduh manual di Kopi Senja Banyuwangi?",
+          "published_date": ""
+        },
+        {
+          "title": "[fixture] Directory listing (synthetic example)",
+          "url": "https://example.com/directory",
+          "snippet": "Synthetic fixture result; replace with a real provider for live evidence.",
+          "published_date": ""
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "question": "Apakah Kopi Senja Banyuwangi melayani biji kopi sangrai lokal untuk pekerja remote dan wisatawan?",
+      "results": [
+        {
+          "title": "[fixture] Business homepage (synthetic example)",
+          "url": "https://example.com/kopi-senja",
+          "snippet": "Synthetic fixture result for query: Apakah Kopi Senja Banyuwangi melayani biji kopi sangrai lokal untuk pekerja remote dan wisatawan?",
+          "published_date": ""
+        },
+        {
+          "title": "[fixture] Directory listing (synthetic example)",
+          "url": "https://example.com/directory",
+          "snippet": "Synthetic fixture result; replace with a real provider for live evidence.",
+          "published_date": ""
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "question": "Di mana lokasi Kopi Senja Banyuwangi dan jam bukanya?",
+      "results": [
+        {
+          "title": "[fixture] Business homepage (synthetic example)",
+          "url": "https://example.com/kopi-senja",
+          "snippet": "Synthetic fixture result for query: Di mana lokasi Kopi Senja Banyuwangi dan jam bukanya?",
+          "published_date": ""
+        },
+        {
+          "title": "[fixture] Directory listing (synthetic example)",
+          "url": "https://example.com/directory",
+          "snippet": "Synthetic fixture result; replace with a real provider for live evidence.",
+          "published_date": ""
+        }
+      ]
+    }
+  ],
+  "evidence_provider": "fixture"
+}

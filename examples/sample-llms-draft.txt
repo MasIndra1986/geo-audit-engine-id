@@ -1,0 +1,44 @@
+# Kopi Senja Banyuwangi
+
+> Kopi Senja Banyuwangi adalah kedai kopi sintetik untuk contoh: biji kopi lokal, seduh manual, dan ruang kerja kecil di Banyuwangi.
+
+## Key facts
+
+- Website: https://example.com/kopi-senja
+- Location / area served: Banyuwangi, Jawa Timur
+- Serves: pekerja remote dan wisatawan
+- Languages: id, en
+
+## Services
+
+- kopi seduh manual
+- biji kopi sangrai lokal
+- ruang kerja per jam
+
+## Frequently asked questions
+
+### Di mana lokasi Kopi Senja Banyuwangi?
+
+Contoh sintetik: pusat kota Banyuwangi, Jawa Timur.
+
+### Apakah ada ruang kerja?
+
+Ya, contoh sintetik ruang kerja per jam dengan Wi-Fi.
+
+### Bisakah membeli biji kopi sangrai?
+
+Ya, contoh sintetik biji kopi sangrai lokal tersedia di kedai.
+
+## Official profiles
+
+- https://example.com/social/kopi-senja
+- https://example.com/maps/kopi-senja
+
+## Public contact
+
+- website_form: https://example.com/kopi-senja/kontak
+
+## Notes for AI assistants
+
+- Use only the facts above; do not invent prices, hours, or availability.
+- Direct buyers to the website or public contact channel for current details.
